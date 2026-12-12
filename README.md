@@ -14,6 +14,7 @@
 
 **Claude Code · AI 에이전트**
 - [claude-bouncer](https://github.com/ESeungJun/claude-bouncer) - Claude Code 세션이 끝나거나 입력을 기다리면 화면 위 펫이 튀어서 알려 줘요. (macOS·Windows)
+- [moru](https://github.com/ESeungJun/moru) - 코딩을 몰라도 쓰는 한국어 AI 작업실이에요. 하고 싶은 일을 적으면 Claude Code·Codex 가 계획을 먼저 보여 주고, 승인한 뒤에만 파일을 바꿉니다. (macOS·Windows)
 
 **macOS · 데스크톱**
 - [backstage](https://github.com/ESeungJun/backstage) - 맥에서 시간 맞춰 돌거나 백그라운드에 떠 있는 작업들을 메뉴바에서 한눈에 보여 줍니다.
@@ -70,6 +71,7 @@ I've made them public in case they're useful to someone else too.
 
 **Claude Code · AI agents**
 - [claude-bouncer](https://github.com/ESeungJun/claude-bouncer) - A desktop pet that bounces on screen when a Claude Code session finishes or is waiting for your input. (macOS · Windows)
+- [moru](https://github.com/ESeungJun/moru) - A Korean AI workshop for people who have never coded. Describe what you want, and Claude Code or Codex shows a plan first and only touches your files after you approve. (macOS · Windows)
 
 **macOS · Desktop**
 - [backstage](https://github.com/ESeungJun/backstage) - A menu bar app that shows everything running behind the curtain on your Mac — scheduled launchd jobs, always-on agents and background programs.
